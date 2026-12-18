@@ -315,6 +315,7 @@
   .columns p { font-size: 0.9375rem; line-height: 1.5; }
   .columns .links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 12px; font-size: 0.875rem; }
   .columns img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; display: block; margin: 8px 0 12px; border-radius: 6px; }
+  .columns img.poster { aspect-ratio: auto; }   /* a poster is shown whole, at its own proportions */
   /* Three pictures in one column: a big one on top, two small ones under it */
   .trio { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 8px 0 12px; }
   .trio img { margin: 0; aspect-ratio: 4 / 3; border-radius: 0; transition: transform .4s ease; }
@@ -523,46 +524,46 @@
 
       <!-- Columns with rules between them (add another <article class="col"> for a third). To add a picture to a story: put <img src="…" alt="" loading="lazy"> right after the <time> line -->
       <div class="columns">
-        <div class="col stack">
-          <article>
-            <div class="story-top"><span class="tag">New</span></div>
-            <p class="when"><time datetime="2026-12">Dec 2026</time></p>
-            <h3 class="head">Two papers and a workshop at CHI 2027</h3>
-            <p>Two co-authored papers were accepted, and our workshop <a href="https://sites.google.com/view/computational-uichi27/home" target="_blank" rel="noopener">“Attention is all UI needs”<span class="sr"> (opens in a new tab)</span></a>, the 6th Computational UI workshop, is open for submissions until Feb 9.</p>
-            <p class="links golinks">
-              <a class="golink" href="https://lnkd.in/p/gKb7MynE" target="_blank" rel="noopener"><svg class="go" aria-hidden="true"><use href="#i-go"/></svg>Call for participation<span class="sr">, on LinkedIn</span><span class="sr"> (opens in a new tab)</span></a>
-            </p>
-          </article>
-          <article>
-            <p class="when"><time datetime="2026-05">May 2026</time></p>
-            <h3 class="head">Hello, Salt Lake City</h3>
-            <p>Arrived to start my PhD journey at the University of Utah. 💪</p>
-            <!-- This picture stretches to fill whatever space is left in the column -->
-            <img class="fill" src="photos/slc-start.jpg" alt="A UTA bus passing under the South Campus Drive sign, snow-capped mountains behind" width="1400" height="933" loading="lazy" decoding="async" onerror="this.remove()">
-          </article>
-        </div>
-        <article class="col wide">
-          <p class="when">Barcelona, <time datetime="2026-04">Apr 2026</time></p>
-          <!-- Each picture opens the matching LinkedIn post -->
-          <div class="trio">
-            <a class="pic" href="https://lnkd.in/p/gQn9UWrM" target="_blank" rel="noopener" aria-label="Workshop recap, on LinkedIn (opens in a new tab)"><img src="photos/chi-2026-workshop.jpg" alt="Group photo of the Human–AI–UI workshop participants" width="1280" height="691" loading="lazy" decoding="async"></a>
-            <a class="pic" href="https://lnkd.in/p/g4MCic7g" target="_blank" rel="noopener" aria-label="The talk, on LinkedIn (opens in a new tab)"><img src="photos/chi-2026-talk.jpg" alt="Astrid presenting Mind the Gap at a lectern, the final slide behind her" width="1200" height="900" loading="lazy" decoding="async"></a>
-            <span class="pic"><img src="photos/chi-2026-stage.jpg" alt="The CHI 2026 student volunteers on stage in Barcelona, in red T-shirts" width="1200" height="799" loading="lazy" decoding="async"></span>
-          </div>
-          <h3 class="head">A full week at CHI 2026</h3>
-          <p>Presented our paper <a href="#mind-the-gap">“Mind the Gap”</a>, organized my first CHI workshop (the 5th <a href="https://sites.google.com/view/computational-uichi26/home" target="_blank" rel="noopener">Computational UI workshop<span class="sr"> (opens in a new tab)</span></a>), and served as a student volunteer at CHI for the first time.</p>
+        <article class="col">
+          <div class="story-top"><span class="tag">New</span></div>
+          <p class="when">Pittsburgh, <time datetime="2026-12">Dec 2026</time></p>
+          <a href="https://lnkd.in/p/gKb7MynE" target="_blank" rel="noopener" aria-label="Call for participation, on LinkedIn (opens in a new tab)"><img class="poster" src="photos/%C2%BFAttention%201.gif" alt="Poster for the CHI 2027 workshop “Attention is all UI needs”, the 6th Computational UI Workshop: May 10–14, 2027, Pittsburgh; submissions due Feb 9, 2027" width="1200" height="1200" loading="lazy" decoding="async"></a>
+          <h3 class="head">Two papers and a workshop at CHI 2027</h3>
+          <p>Two co-authored papers were accepted, and our workshop <a href="https://sites.google.com/view/computational-uichi27/home" target="_blank" rel="noopener">“Attention is all UI needs”<span class="sr"> (opens in a new tab)</span></a>, the 6th Computational UI workshop, is open for submissions until Feb 9.</p>
           <p class="links golinks">
-            <a class="golink" href="https://lnkd.in/p/gQn9UWrM" target="_blank" rel="noopener"><svg class="go" aria-hidden="true"><use href="#i-go"/></svg>Workshop recap<span class="sr">, on LinkedIn</span><span class="sr"> (opens in a new tab)</span></a>
-            <a class="golink" href="https://lnkd.in/p/g4MCic7g" target="_blank" rel="noopener"><svg class="go" aria-hidden="true"><use href="#i-go"/></svg>The talk<span class="sr">, on LinkedIn</span><span class="sr"> (opens in a new tab)</span></a>
-            <a class="golink" href="https://lnkd.in/p/g6v_JihV" target="_blank" rel="noopener"><svg class="go" aria-hidden="true"><use href="#i-go"/></svg>Lab logo and swag<span class="sr">, on LinkedIn</span><span class="sr"> (opens in a new tab)</span></a>
+            <a class="golink" href="https://lnkd.in/p/gKb7MynE" target="_blank" rel="noopener"><svg class="go" aria-hidden="true"><use href="#i-go"/></svg>Call for participation<span class="sr">, on LinkedIn</span><span class="sr"> (opens in a new tab)</span></a>
           </p>
         </article>
+        <div class="col wide stack">
+          <article>
+            <img class="story-logo" src="photos/cscw-2026-logo.png" alt="CSCW 2026" width="600" height="247" loading="lazy" decoding="async">
+            <p class="when">Salt Lake City, <time datetime="2026-10">Oct 2026</time></p>
+            <h3 class="head">See you at CSCW 2026</h3>
+            <p>I'll be there as a student volunteer. Come find me for a coffee chat ☕️</p>
+          </article>
+          <article>
+            <p class="when">Barcelona, <time datetime="2026-04">Apr 2026</time></p>
+            <!-- Each picture opens the matching LinkedIn post -->
+            <div class="trio">
+              <a class="pic" href="https://lnkd.in/p/gQn9UWrM" target="_blank" rel="noopener" aria-label="Workshop recap, on LinkedIn (opens in a new tab)"><img src="photos/chi-2026-workshop.jpg" alt="Group photo of the Human–AI–UI workshop participants" width="1280" height="691" loading="lazy" decoding="async"></a>
+              <a class="pic" href="https://lnkd.in/p/g4MCic7g" target="_blank" rel="noopener" aria-label="The talk, on LinkedIn (opens in a new tab)"><img src="photos/chi-2026-talk.jpg" alt="Astrid presenting Mind the Gap at a lectern, the final slide behind her" width="1200" height="900" loading="lazy" decoding="async"></a>
+              <span class="pic"><img src="photos/chi-2026-stage.jpg" alt="The CHI 2026 student volunteers on stage in Barcelona, in red T-shirts" width="1200" height="799" loading="lazy" decoding="async"></span>
+            </div>
+            <h3 class="head">A full week at CHI 2026</h3>
+            <p>Presented our paper <a href="#mind-the-gap">“Mind the Gap”</a>, organized my first CHI workshop (the 5th <a href="https://sites.google.com/view/computational-uichi26/home" target="_blank" rel="noopener">Computational UI workshop<span class="sr"> (opens in a new tab)</span></a>), and served as a student volunteer at CHI for the first time.</p>
+            <p class="links golinks">
+              <a class="golink" href="https://lnkd.in/p/gQn9UWrM" target="_blank" rel="noopener"><svg class="go" aria-hidden="true"><use href="#i-go"/></svg>Workshop recap<span class="sr">, on LinkedIn</span><span class="sr"> (opens in a new tab)</span></a>
+              <a class="golink" href="https://lnkd.in/p/g4MCic7g" target="_blank" rel="noopener"><svg class="go" aria-hidden="true"><use href="#i-go"/></svg>The talk<span class="sr">, on LinkedIn</span><span class="sr"> (opens in a new tab)</span></a>
+              <a class="golink" href="https://lnkd.in/p/g6v_JihV" target="_blank" rel="noopener"><svg class="go" aria-hidden="true"><use href="#i-go"/></svg>Lab logo and swag<span class="sr">, on LinkedIn</span><span class="sr"> (opens in a new tab)</span></a>
+            </p>
+          </article>
+        </div>
       </div>
 
       <details class="earlier">
         <summary>Earlier news</summary>
         <ul class="rows">
-          <li><time class="when" datetime="2026-10">Oct 2026</time><span>Student volunteer at CSCW 2026 in Salt Lake City.</span></li>
+          <li><time class="when" datetime="2026-05">May 2026</time><span>Arrived in Salt Lake City to start my PhD at the University of Utah. 💪</span></li>
           <li><time class="when" datetime="2026-03">Mar 2026</time><span><a href="#mind-the-gap">“Mind the Gap”</a> accepted at CHI 2026.</span></li>
           <li><time class="when" datetime="2026-01">Jan 2026</time><span>Our workshop <a href="https://sites.google.com/view/computational-uichi26/home" target="_blank" rel="noopener">“Human–AI–UI Interactions Across Modalities”<span class="sr"> (opens in a new tab)</span></a> accepted at CHI 2026.</span></li>
           <li><time class="when" datetime="2025-04">Apr 2025</time><span>Heading to UIST 2025 as a student volunteer.</span></li>
